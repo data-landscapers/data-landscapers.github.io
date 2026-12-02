@@ -6,14 +6,13 @@ date: 2026-12-02
 author: Bill Anderson
 category: Finance
 summary: Aid, national budgets and African and non-African private finance, read together for the first time. African capital is rising fast, but on a few deals; states pay for the foundations, and whole sectors are left behind.
-sitemap: false
 ---
-
-<!-- DRAFT (Claude, 2026-12-02) for Bill to edit. Not in _posts/, so the Writing list does not show it; sitemap: false keeps it out of the sitemap. To publish, move it to _posts/YYYY-MM-DD-financing-digital-transformation.md and delete the sitemap line. Figures: assets/uploads/financing-dt-NN.png, exported from Claude outputs/all-finance-deck-2026-12-02.pptx; NN is the slide number. Each figure links to its full-size image, for phones. -->
 
 Nobody has yet tracked digital finance in Africa as a single flow. Donors report aid to the OECD and IATI. Private deals are announced in press releases. National budgets sit in finance ministries' PDFs. Each source gives part of the picture, and none of them uses the same categories as the others.
 
-Corpus puts all four sources into one table and classifies them with one taxonomy. What follows is a first look at what that table shows for 2024 to 2026: US$46 billion of commitments, from aid, national budgets, and African and non-African finance.
+Corpus puts all three sources into one table and classifies them with one taxonomy. What follows is a first look at what that table shows for 2024 to 2026: US\$46 billion of commitments, from aid, national budgets, and African and non-African finance.
+
+Click on the images to enlarge them.
 
 [![Three partial sources, national budgets, aid and other finance, converge on one integrated dataset in Corpus](/assets/uploads/financing-dt-02.png)](/assets/uploads/financing-dt-02.png)
 
@@ -25,9 +24,9 @@ The three sources reach us in very different ways. Most aid can be read from pub
 
 ## Where the money comes from, and who from
 
-Non-African finance is the largest source, at 41%. National budgets come next at 30%, then African finance at 18%. Aid is the smallest, at 11%.
+Non-African non-state finance is the largest source, at 41%. National budgets come next at 30%, then African finance at 18%. Aid is the smallest, at 11%.
 
-Instruments complicate the picture. More than half of African and non-African finance is either self-funded investment or a memorandum of understanding. An MoU is a statement of intent, not money committed, so read those figures as a ceiling.
+Instruments complicate the picture. More than half of African and non-African finance is either self-funded investment or a memorandum of understanding. An MoU is a statement of intent, not yet money committed, so read those figures as a ceiling.
 
 [![All digital finance by source and instrument](/assets/uploads/financing-dt-04.png)](/assets/uploads/financing-dt-04.png)
 
@@ -37,7 +36,7 @@ Look at the financiers and the concentration is obvious. The World Bank makes up
 
 ## Where the money goes
 
-Infrastructure gets most of the money. ICT infrastructure takes 55% of everything, and digital public infrastructure 27%. Technology, data and governance share most of what remains. Governance gets US$1.4 billion, and four-fifths of that is strategies and plans.
+Infrastructure gets most of the money. ICT infrastructure takes 55% of everything, and digital public infrastructure 27%. Technology, data and governance share most of what remains. Governance gets US\$1.4 billion, and four-fifths of that is strategies and plans.
 
 [![All digital finance by chapter and topic](/assets/uploads/financing-dt-06.png)](/assets/uploads/financing-dt-06.png)
 
@@ -45,9 +44,9 @@ Infrastructure gets most of the money. ICT infrastructure takes 55% of everythin
 
 The sources do not compete for the same topics. African and non-African financiers back what earns a return: connectivity, data storage and AI. States' own budgets pay for identity, statistics, registries and e-government. Aid is present almost everywhere, but it leads on only one topic, innovation ecosystems.
 
-[![Topics over US$500 million, by total and by share of each source](/assets/uploads/financing-dt-07.png)](/assets/uploads/financing-dt-07.png)
+[![Topics over US\$500 million, by total and by share of each source](/assets/uploads/financing-dt-07.png)](/assets/uploads/financing-dt-07.png)
 
-The starkest case is the foundations: standards, data protection, regulation, research and public participation. Together they get 1% of digital finance, and almost all of it comes from budgets and aid. Out of US$27 billion, private finance put in US$0.3 million. Whoever builds the networks, the rules that govern them are a public cost.
+The starkest case is the foundations: standards, data protection, regulation, research and public participation. Together they get 1% of digital finance, and almost all of it comes from budgets and aid. Out of US\$27 billion, private finance put in US\$0.3 million. Whoever builds the networks, the rules that govern them are a public cost.
 
 [![Ten foundation topics as 100% bars by source, under all digital finance](/assets/uploads/financing-dt-08.png)](/assets/uploads/financing-dt-08.png)
 
@@ -69,7 +68,7 @@ The landing points are uneven too. These maps set connectivity finance per squar
 
 ## What states pay for themselves
 
-National budgets are the source nobody else adds up. South Africa budgets the most, about US$660 million a year. Among the fifteen largest budgets, Botswana spends the most both per head and as a share of its economy.
+National budgets are the source nobody else adds up. South Africa budgets the most, about US\$660 million a year. Among the fifteen largest budgets, Botswana spends the most both per head and as a share of its economy.
 
 [![The fifteen states that budget most for digital, with per head and share of GDP](/assets/uploads/financing-dt-12.png)](/assets/uploads/financing-dt-12.png)
 
@@ -83,7 +82,7 @@ Digital spending is not mainly an ICT ministry's business. ICT ministries hold o
 
 ## The sectors left behind
 
-The final chart shows the gaps. Social protection, agriculture, local government and the environment together get 1.1% of digital finance. States budget US$15 million for the environment's digital needs, and that is across three years and the whole continent.
+The final chart shows the gaps. Social protection, agriculture, local government and the environment together get 1.1% of digital finance. States budget US\$15 million for the environment's digital needs, and that is across three years and the whole continent.
 
 [![Social protection, agriculture, local government and the environment against all digital finance](/assets/uploads/financing-dt-15.png)](/assets/uploads/financing-dt-15.png)
 
