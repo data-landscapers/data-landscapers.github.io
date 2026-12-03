@@ -33,7 +33,7 @@ There is one row for each incident in each country, updated as news arrives. Eve
 
 The first version holds 90 incidents in 27 countries, dated from January to November 2026. Personal data is involved, or may be, in 51 of them. For 51 we have found no official response at all.
 
-[![Cyber incidents per month, January to November 2026, showing how many involve personal data](/assets/uploads/cyber-incidents-2026-by-month.png)](/assets/uploads/cyber-incidents-2026-by-month.png)
+[![Cyber incidents per month, January to November 2026, showing how many involve personal data](/assets/uploads/cyber-incidents-by-month-2026-12-03.png)](/assets/uploads/cyber-incidents-by-month-2026-12-03.png)
 
 Read these numbers with care. The table shows what was disclosed and what we found. A country with more rows may simply disclose more, not suffer more. "None found" does not prove that officials did nothing. But silence is worth recording: people cannot protect themselves from a breach nobody tells them about.
 
