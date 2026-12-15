@@ -89,3 +89,5 @@ The final chart shows the gaps. Social protection, agriculture, local government
 ## The data
 
 Every chart is built from the published [all finance table](https://corpus.data-landscapers.io/finance/all/), which updates daily as Corpus collects. The figures are commitments, not disbursements, and they are as recorded to December 2026. Analysts may disagree with our selections, methodology and taxonomy, and we welcome the feedback.
+
+The charts above are as they stood on 2 December. The [slides page](https://corpus.data-landscapers.io/finance/all/slides/) redraws every one of them, and the PowerPoint, whenever the data changes.
