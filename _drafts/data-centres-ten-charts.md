@@ -1,9 +1,9 @@
 ---
 layout: article
-title: "Africa's data centres: who builds, owns and controls them"
-subtitle: Ten charts from Corpus's data centres table, and what they say about where Africa's data can live.
+title: "Update on Africa's data centres: who builds, owns and controls them"
+subtitle: Eleven charts from Corpus's data centres table, and what they say about where Africa's data can live.
 date: 2026-12-18
-author: Bill Anderson
+author: Bill Anderson and Claude Code
 category: Infrastructure
 summary: Corpus now tracks 669 data centres in 54 countries. Five countries hold over a third of them, the promised capacity is five times what is running, and only 15 countries can keep a separated backup at home. Inside a regional bloc, every country could.
 ---
@@ -18,7 +18,7 @@ Click on the images to enlarge them.
 
 ## A table that updates itself
 
-Every row links to its sources, 3,845 of them in all. Since the move to Corpus the table has gained 93 facilities, and rows have been updated 589 times as new sources said something new: a site opening, an owner changing, a project stalling.
+Every row links to its sources, 3,845 of them in all. Since the move to Corpus the table has grown from 577 facilities to 669, a net gain of 93, and rows have been updated 589 times as new sources said something new: a site opening, an owner changing, a project stalling.
 
 [![Corpus tracks every data centre in Africa: the size of the table, and its additions and updates by month since September](/assets/uploads/data-centres-tracked-daily-2026-12-18.png)](/assets/uploads/data-centres-tracked-daily-2026-12-18.png)
 
@@ -50,9 +50,15 @@ Half of that promise rests on four projects: the Vexa campus at Coega, the Moroc
 
 ## Who controls them
 
-African owners control 73% of facilities, but that figure is carried by the state's own. Almost every government data centre is African-controlled. In the colocation market, where companies rent space, a third are under foreign or joint control. Of the hyperscale sites, built for or by cloud providers, 78% are.
+African owners control 73% of facilities, and almost every government data centre. In the colocation market, where companies rent space, a third are under foreign or joint control. Of the hyperscale sites, built for or by cloud providers, 78% are.
 
 [![Control of data centres by facility type: African, joint, other foreign and US](/assets/uploads/data-centres-who-controls-2026-12-18.png)](/assets/uploads/data-centres-who-controls-2026-12-18.png)
+
+Count power instead of buildings and the picture changes. US owners control 7% of facilities but 40% of the capacity running, because Digital Realty, which owns Teraco, runs South Africa's largest campuses: 198 of the 210 MW that US owners hold. African owners hold 40% of it.
+
+The plans tilt back. African owners hold 65% of the capacity planned, and US owners 20%. These shares cover only the facilities that report their power, and leave out those whose control we do not yet know, among them the 556 MW Vexa campus at Coega.
+
+[![Who controls the capacity: megawatts of IT power by control, running, being built and planned](/assets/uploads/data-centres-who-controls-capacity-2026-12-18.png)](/assets/uploads/data-centres-who-controls-capacity-2026-12-18.png)
 
 ## The hyperscalers
 
